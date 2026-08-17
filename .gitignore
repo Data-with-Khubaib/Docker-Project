@@ -1,0 +1,10 @@
+# Node dependencies
+node_modules/
+
+# Environment Variables & Secrets
+.env
+
+# Logs & System files
+*.log
+npm-debug.log*
+.DS_Store

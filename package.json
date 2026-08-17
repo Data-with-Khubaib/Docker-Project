@@ -1,0 +1,16 @@
+{
+  "name": "docker-compose-learning-project",
+  "version": "1.0.0",
+  "description": "Simple Node.js REST API using PostgreSQL and Redis",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "redis": "^4.6.13"
+  }
+}
